@@ -16,6 +16,10 @@
             arch: loongarch64
           - release: "202510"
             arch: armv7
+          - release: "202510"
+            arch: powerpc
+          - release: "202510"
+            arch: alpha
           - release: "202510-build"
             arch: aarch64
           - release: "202510-build"
@@ -34,6 +38,10 @@
             arch: loongarch64
           - release: "202510-build"
             arch: armv7
+          - release: "202510-build"
+            arch: powerpc
+          - release: "202510-build"
+            arch: alpha
           - release: "202604"
             arch: aarch64
           - release: "202604"
@@ -52,6 +60,10 @@
             arch: loongarch64
           - release: "202604"
             arch: armv7
+          - release: "202604"
+            arch: powerpc
+          - release: "202604"
+            arch: alpha
           - release: "202604-build"
             arch: aarch64
           - release: "202604-build"
@@ -70,6 +82,10 @@
             arch: loongarch64
           - release: "202604-build"
             arch: armv7
+          - release: "202604-build"
+            arch: powerpc
+          - release: "202604-build"
+            arch: alpha
           - release: "202610"
             arch: aarch64
           - release: "202610"
@@ -88,6 +104,10 @@
             arch: loongarch64
           - release: "202610"
             arch: armv7
+          - release: "202610"
+            arch: powerpc
+          - release: "202610"
+            arch: alpha
           - release: "202610-build"
             arch: aarch64
           - release: "202610-build"
@@ -106,3 +126,7 @@
             arch: loongarch64
           - release: "202610-build"
             arch: armv7
+          - release: "202610-build"
+            arch: powerpc
+          - release: "202610-build"
+            arch: alpha
