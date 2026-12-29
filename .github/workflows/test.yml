@@ -203,7 +203,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -455,7 +455,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -770,7 +770,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -906,7 +906,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}', 'tar') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         mem: 4096
         debug: true
@@ -973,7 +973,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}', '9p') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         mem: 4096
         debug: true
@@ -1169,7 +1169,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1284,7 +1284,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in OpenIndiana
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1366,7 +1366,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in OpenIndiana
       continue-on-error: true
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -1458,7 +1458,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in OpenIndiana
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1506,7 +1506,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1635,7 +1635,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         mem: 4096
         debug: true
@@ -1701,7 +1701,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         mem: 4096
         debug: true
@@ -1785,7 +1785,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         mem: 4096
         debug: true
@@ -1850,7 +1850,7 @@ jobs:
     - name: Test in OpenIndiana
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         mem: 4096
         debug: true
@@ -1928,7 +1928,7 @@ jobs:
     - name: Test in OpenIndiana
       id: testerr
       continue-on-error: true
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1974,7 +1974,7 @@ jobs:
     - name: Test in OpenIndiana
       id: testpass
       continue-on-error: true
-      uses: vmactions/openindiana-vm@2a1c91e17bbf79558ea94ae96e523e72ea796f0c
+      uses: vmactions/openindiana-vm@c10c3dff09cc5693ce5cb542c540e6be34bdda0a
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
