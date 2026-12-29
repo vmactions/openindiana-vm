@@ -1,6 +1,6 @@
 {
   "name": "vmactions-OpenIndiana",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "GitHub actions for OpenIndiana",
   "type": "module",
   "main": "index.js",
